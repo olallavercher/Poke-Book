@@ -9,9 +9,9 @@
     <script src="js/main.js" defer></script>
 </head>
 <body>
-      <header>
-            <img src="assets/logo.png" alt="Logo de Poke-book">
-            <h1>Poke-book</h1>
+    <header>
+        <img src="assets/logo.png" alt="Logo de Poke-book">
+        <h1>Poke-book</h1>
         <nav>
             <a href="#equipo">Equipo actual</a>
             <a href="#pokedex">Pokédex</a>
@@ -43,7 +43,72 @@
                     <option value="8">Octava Generación</option>
                     <option value="9">Novena Generación</option>
                 </select>
+                <label for="tipo1">Tipo 1:</label>
+                <select id="tipo1" name="tipo1"> <!-- importante: value en minúscula y inglés! son los identificadores de pokeapi. -->
+                    <option value="">Todos los tipos</option>
+                    <option value="normal">Normal</option>
+                    <option value="fire">Fuego</option>
+                    <option value="water">Agua</option>
+                    <option value="grass">Planta</option>
+                    <option value="electric">Eléctrico</option>
+                    <option value="ice">Hielo</option>
+                    <option value="fighting">Lucha</option>
+                    <option value="poison">Veneno</option>
+                    <option value="ground">Tierra</option>
+                    <option value="flying">Volador</option>
+                    <option value="psychic">Psíquico</option>
+                    <option value="bug">Bicho</option>
+                    <option value="rock">Roca</option>
+                    <option value="ghost">Fantasma</option>
+                    <option value="dragon">Dragón</option>
+                    <option value="dark">Siniestro</option>
+                    <option value="steel">Acero</option>
+                    <option value="fairy">Hada</option>
+                </select>
+                <label for="tipo2">Tipo 2:</label>
+                <select id="tipo2" name="tipo2">
+                    <option value="">Todos los tipos</option>
+                    <option value="normal">Normal</option>
+                    <option value="fire">Fuego</option>
+                    <option value="water">Agua</option>
+                    <option value="grass">Planta</option>
+                    <option value="electric">Eléctrico</option>
+                    <option value="ice">Hielo</option>
+                    <option value="fighting">Lucha</option>
+                    <option value="poison">Veneno</option>
+                    <option value="ground">Tierra</option>
+                    <option value="flying">Volador</option>
+                    <option value="psychic">Psíquico</option>
+                    <option value="bug">Bicho</option>
+                    <option value="rock">Roca</option>
+                    <option value="ghost">Fantasma</option>
+                    <option value="dragon">Dragón</option>
+                    <option value="dark">Siniestro</option>
+                    <option value="steel">Acero</option>
+                    <option value="fairy">Hada</option>
+                </select>
             </form>
+
+            <p id="estado-consulta"></p>
+            <div id="resultados">
+            </div>
+        </section>
+        <section id="ficha-pokemon">
+            <h2>Ficha Pokémon</h2>
+            <p>Selecciona un Pokémon para consultar sus características.</p>
+            <div id="datos-pokemon">
+            </div>
+        </section>
+        <section id="mi-equipo">
+            <h2>Mi Equipo</h2>
+            <form id="form-equipo">
+                <label for="pokemon-equipo">Nombre del Pokémon:</label>
+                <input type="text" id="pokemon-equipo" name="pokemon" list="lista-pokemon" required>
+                <label for="alias">Alias:</label>
+                <input type="text" id="alias" name="alias" maxlength="20" placeholder="Introduce un alias (opcional)">
+                <button type="submit">Añadir al equipo</button>
+            </form>
+
         </section>
 
         <section id="equipo">
