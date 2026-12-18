@@ -44,4 +44,5 @@ por generación y tipo.
 ## Declaración transparente de IA
 
 Durante la realización de esta práctica he utilizado ChatGPT como herramienta para resolver dudas, adaptar el logo, revisar errores de sintaxis y maquetar el archivo README.md en general.
+A parte, me ha decidir como estructurar los elementos. No porque inicialmente fueran erróneos, sinó para facilitar su lectura y entendimiento.
 A parte, he usado los inline suggestions de VSC, algo que ha agilizado mucho la creación de los ficheros.

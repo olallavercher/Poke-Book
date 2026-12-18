@@ -1,0 +1,64 @@
+/*Variables globales de Poke-Book*/
+:root {
+    --granate: #782D3B;
+    --gris: #343434;
+    --negro: #171717;
+    --ocre: #BA9048;
+    --blanco: #E8E4DC;
+
+    --fuente-titulos: "Lilita One", Arial, sans-serif;
+    --fuente-texto: Arial, sans-serif;
+
+    --espacio-pequeno: 0.5rem;
+    --espacio-mediano: 1rem;
+
+    --sombra: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+/* Normalización */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* Estils generals */
+body {
+    background-color: var(--negro);
+    color: var(--blanco);
+    font-family: var(--fuente-texto);
+    font-size: 1rem;
+}
+
+/*Títols*/
+h1, h2, h3 {
+    font-family: var(--fuente-titulos);
+    font-weight: normal;
+}
+
+h1 {
+    font-size: 2rem;
+}
+
+h2 {
+    font-size: 1.5rem;
+}
+
+h3 {
+    font-size: 1.125rem;
+}
+
+/* Capçalera */
+header {
+    background-color: var(--granate);
+    padding: var(--espacio-mediano);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--espacio-pequeno);
+}
+
+header img {
+    width: 6rem;
+    height: auto;
+}
