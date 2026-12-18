@@ -9,6 +9,49 @@
     <script src="js/main.js" defer></script>
 </head>
 <body>
+      <header>
+            <img src="assets/logo.png" alt="Logo de Poke-book">
+            <h1>Poke-book</h1>
+        <nav>
+            <a href="#equipo">Equipo actual</a>
+            <a href="#pokedex">Pokédex</a>
+        </nav>
+        <button type="button" id="modo-oscuro">Modo oscuro</button>
+        <button type="button" id="modo-claro">Modo claro</button>
+    </header>
 
+    <main>
+        <section id="pokedex">
+            <h2>Pokédex</h2>
+            <h3>Filtros</h3>
+            <button type="button" id="toggle-filtros">+ / -</button>
+            <form id="form-filtros">
+                <label for="nombre-pokemon">Buscar Pokémon:</label>
+                <input type="text" id="nombre-pokemon" name="nombre" placeholder="Introduce un Pokémon" list="lista-pokemon">
+                <datalist id="lista-pokemon">
+                </datalist>
+                <label for="generacion">Generación:</label>
+                <select id="generacion" name="generacion">
+                    <option value="">Todas las generaciones</option>
+                    <option value="1">Primera Generación</option>
+                    <option value="2">Segunda Generación</option>
+                    <option value="3">Tercera Generación</option>
+                    <option value="4">Cuarta Generación</option>
+                    <option value="5">Quinta Generación</option>
+                    <option value="6">Sexta Generación</option>
+                    <option value="7">Séptima Generación</option>
+                    <option value="8">Octava Generación</option>
+                    <option value="9">Novena Generación</option>
+                </select>
+            </form>
+        </section>
+
+        <section id="equipo">
+            <h2>Equipo actual</h2>
+        </section>
+    </main>
+
+    <footer>
+    </footer>
 </body>
 </html>
