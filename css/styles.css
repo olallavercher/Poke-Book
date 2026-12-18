@@ -62,3 +62,210 @@ header img {
     width: 6rem;
     height: auto;
 }
+
+/*Navegación*/
+nav {
+    display:flex;
+    justify-content: center; /* Amb justify-content: center; centrem els elements a l'eix principal. */
+    flex-wrap: wrap; /* ": amb flex-wrap: wrap; fem q els elements saltin a la seguent linea si no hi caben.*/
+    gap: var(--espacio-pequeno);
+}
+
+nav a {
+    background-color: var(--gris);
+    color: var(--blanco);
+    text-decoration: none;
+    padding: var(--espacio-mediano);
+    border-radius: 0.5rem;
+    min-width: 3rem;
+    min-height: 3rem;
+}
+
+
+/* Botons */
+button {
+    background-color: var(--ocre);
+    color: var(--negro);
+    font-family: var(--fuente-texto);
+    font-size: 1rem;
+    padding: var(--espacio-pequeno);
+    border: none;
+    border-radius: 0.5rem;
+    min-width: 3rem;
+    min-height: 3rem;
+    cursor: pointer;
+}
+
+/* Contenido principal */
+main {
+    display: grid; /* Grid: per distribuir en columnes i files. display l'activa*/
+    grid-template-columns: 1fr;
+    gap: var(--espacio-mediano);
+    padding: var(--espacio-mediano);
+}
+
+/* Seccions */
+section {
+    background-color: var(--gris);
+    padding: var(--espacio-mediano);
+    border-radius: 0.75rem;
+    box-shadow: var(--sombra);
+}
+
+section h2 {
+    margin-bottom: var(--espacio-mediano);
+    color: var(--ocre);
+}
+
+/* Formularios */
+
+form {
+    display: flex;
+    flex-direction: column;
+    gap: var(--espacio-mediano);
+    margin-top: var(--espacio-mediano);
+    margin-bottom: var(--espacio-mediano);
+}
+
+input, select {
+    width: 100%;
+    min-height: 3rem;
+    padding: var(--espacio-pequeno);
+    background-color: var(--blanco);
+    color: var(--negro);
+    font-family: var(--fuente-texto);
+    font-size: 1rem;
+    border: 1px solid var(--ocre);
+    border-radius: 0.5rem;
+}
+
+/* Elementos interactivos */
+button:hover, nav a:hover { /* hover = pseudoclase. quan el ratolí passa per sobre de l'element */
+    background-color: var(--blanco);
+    color: var(--negro);
+}
+
+input:focus, select:focus, button:focus, nav a:focus { /* focus = reacció quan pots interactuar amb l'element */
+    outline: 3px solid var(--ocre);
+    outline-offset: 2px;
+}
+
+/* Validación del formulario */
+
+#pokemon-equipo:focus:invalid {
+    border: 2px solid var(--granate);
+}
+
+#pokemon-equipo:valid {
+    border: 2px solid green;
+}
+
+/* Resultats i equip */
+#resultados, #lista-equipo {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--espacio-mediano);
+    margin-top: var(--espacio-mediano);
+}
+
+.tarjeta {
+    background-color: var(--negro);
+    padding: var(--espacio-mediano);
+    border-radius: 0.5rem;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--espacio-pequeno);
+}
+
+.tarjeta img, #datos-pokemon img {
+    width: 7rem;
+    height: auto;
+}
+
+#ver-mas {
+    margin-top: var(--espacio-mediano);
+}
+
+/* Taula d'estadístiques */
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: var(--espacio-mediano);
+}
+
+th, td {
+    border: 1px solid var(--ocre);
+    padding: var(--espacio-pequeno);
+    text-align: left;
+}
+
+/* Navegación activa */
+nav a.activo {
+    background-color: var(--ocre);
+    color: var(--negro);
+}
+
+/* Footer */
+footer {
+    background-color: var(--granate);
+    color: var(--blanco);
+    padding: var(--espacio-mediano);
+    text-align: center;
+}
+
+footer a {
+    color: var(--blanco);
+}
+
+/* Mode dia */
+body.modo-claro {
+    background-color: var(--blanco);
+    color: var(--negro);
+}
+
+body.modo-claro header {
+    color: var(--blanco);
+}
+
+body.modo-claro section {
+    background-color: white;
+}
+
+body.modo-claro section h2 {
+    color: var(--granate);
+}
+
+body.modo-claro .tarjeta {
+    background-color: var(--blanco);
+}
+
+/* Versión escritorio */
+@media (min-width: 56rem) {
+
+    header {
+        flex-direction: row;
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+
+    main {
+        grid-template-columns: 1fr 1fr;
+        max-width: 75rem;
+        margin: 0 auto;
+    }
+
+    #pokedex, #equipo {
+        grid-column: 1 / -1;
+    }
+
+    #resultados, #lista-equipo {
+        grid-template-columns: 1fr 1fr 1fr;
+    }
+
+    #form-filtros {
+        display: grid;
+        grid-template-columns: auto 1fr auto 1fr;
+        align-items: center;
+    }
+}
