@@ -19,7 +19,7 @@ La aplicación Poke-book es una web interactiva que nos permite filtrar y consul
 | Tipografía principal | Lilita One. H1: 32px, H2: 24px, H3: 18px |
 | Tipografía secundaria | Arial. Párrafos: 16px |
 | Repositorio GitHub | https://github.com/olallavercher/Poke-Book |
-| Despliegue Vercel | Pendiente |
+| Despliegue Vercel | https://poke-book-phi.vercel.app |
 
 ## Diseño previo
 
@@ -31,6 +31,13 @@ La aplicación Poke-book es una web interactiva que nos permite filtrar y consul
 
 ![Boceto escritorio](assets/boceto-escritorio.png)
 
+## Diseño final
+
+![Captura Pokedex + modo oscuro](assets/pokedex.png)
+![Captura equipo + modo claro](assets/equipo-actual.png)
+![Captura filtros +  modo oscuro](assets/filtros.png)
+![Captura Fitxa Charcadet + modo claro](assets/ficha-pokemon.png)
+
 ## Funcionamiento
 
 La aplicación permitirá:
@@ -38,11 +45,17 @@ La aplicación permitirá:
 por generación y tipo. 
 - Consultar información de los Pokémons: altura, peso y tipos.
 - Consultar estadísticas de Pokémons: ataque físico, defensa física, ataque especial, defensa especial, velocidad y los PS.
-- Crear un equipo Pokémon personalizado.
+- Crear un equipo Pokémon personalizado, asignar alias y eliminar Pokémon del equipo.
+- Desplegar y ocultar los filtros de búsqueda.
+- Alternar entre el modo claro y el modo oscuro.
+- Consultar datos en tiempo real usando los datos de PokéAPI.
 
 
 ## Declaración transparente de IA
 
 Durante la realización de esta práctica he utilizado ChatGPT como herramienta para resolver dudas, adaptar el logo, revisar errores de sintaxis y maquetar el archivo README.md en general.
 A parte, me ha decidir como estructurar los elementos. No porque inicialmente fueran erróneos, sinó para facilitar su lectura y entendimiento.
+
+He usado también la IA en el desarrollo de JavaScript, en aspectos que eran necesarios para el funcionamiento de la web pero no habíamos impartido en profundidad en los videos. En todos los casos, he provado el código antes para entender cómo funcionaba, y cuando he dejado comentarios sobre el funcionamiento en varios casos.
+
 A parte, he usado los inline suggestions de VSC, algo que ha agilizado mucho la creación de los ficheros.
